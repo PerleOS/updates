@@ -53,7 +53,7 @@ The Updater reads only the first item of `files`.
 
 **One malformed entry breaks the feed for every device.**
 `datetime`, `files`, `type`, `version`, `filename`, `sha256`, `size` and `url` are required, `files` must not be empty, and `ota_property_files` must be well formed. If any of these fails, the update check fails as a whole.
-Entries are therefore generated from the package, never written by hand.
+Entries are therefore generated from the package with [`make-ota-feed.py`](https://github.com/PerleOS/android_vendor_perleos/blob/lineage-24.0/tools/make-ota-feed.py) of `vendor/perleos`, never written by hand.
 
 `sha256` identifies the entry on the device and must be unique.
 The Updater does not use it to check the download: the package signature is checked against the keys of the running build (`RecoverySystem.verifyPackage`, or by update_engine when the package is streamed).
