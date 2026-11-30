@@ -1,1 +1,17 @@
-[]
+[
+  {
+    "datetime": 1796071466,
+    "files": [
+      {
+        "filename": "perleos-feed-test-do-not-install.zip",
+        "os_patch_level": "2026-11-01",
+        "os_sdk_level": 37,
+        "sha256": "a3566a18bfd467f01809e5ea64d843299ecae40b28b410832e00def8dd12c47c",
+        "size": 1000000000,
+        "url": "https://gitlab.com/api/v4/projects/89686465/packages/generic/j706f/test/perleos-feed-test-do-not-install.zip"
+      }
+    ],
+    "type": "unofficial",
+    "version": "24.0"
+  }
+]
