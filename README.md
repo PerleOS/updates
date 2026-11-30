@@ -8,9 +8,9 @@ SPDX-License-Identifier: CC0-1.0
 The list of PerleOS builds offered by the Updater (*Settings → System → System updates*), one JSON file per device.
 Branch `lineage-24.0` serves PerleOS builds based on LineageOS 24.
 
-| Device | Codename | Feed |
-|---|---|---|
-| Lenovo Tab P11 Pro (TB-J706F) | `j706f` | [`j706f.json`](j706f.json) |
+| Device | Codename | Feed | Release notes |
+|---|---|---|---|
+| Lenovo Tab P11 Pro (TB-J706F) | `j706f` | [`j706f.json`](j706f.json) | [`j706f_changelog.md`](j706f_changelog.md) |
 
 PerleOS builds read their feed from
 `https://raw.githubusercontent.com/PerleOS/updates/lineage-24.0/<codename>.json`,
@@ -18,6 +18,7 @@ where the codename is `ro.updater.next_device`, or `ro.lineage.device` when that
 The address is set in `vendor/perleos` and built into each release, so the repository, the branch and the file names must not be renamed or moved: a released build would stop finding updates, short of installing the next one by hand.
 The file is served as is, without a redirect, which the Updater requires.
 For a test, the property `lineage.updater.uri` replaces the built-in address.
+The Updater's "Recent changes" link opens `<codename>_changelog.md` of the same branch.
 
 raw.githubusercontent.com sends `cache-control: max-age=300`: a change can take about five minutes to reach devices.
 
@@ -63,7 +64,7 @@ The Updater lists an entry only when:
 - `type` equals `ro.lineage.releasetype` of the running system, ignoring case.
 
 It sorts the entries by `datetime` itself.
-An entry with a higher SDK level is listed but cannot be installed, unless `lineage.updater.allow_major_upgrades` is set; its button opens the release notes, which explain the install by hand.
+An entry with a higher SDK level is listed but cannot be installed, unless `lineage.updater.allow_major_upgrades` is set; its button opens the release notes of the device (`<codename>_changelog.md`), which explain the install by hand.
 Builds only read the branch of their own version, so such an entry goes in the feed of the branch that devices are leaving.
 
 ## Rules for entries
