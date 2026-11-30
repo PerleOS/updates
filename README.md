@@ -42,13 +42,14 @@ The format of the LineageOS Updater (`packages/apps/Updater`): a JSON list with 
       }
     ],
     "type": "unofficial",
-    "version": "24.0"
+    "version": "0.1"
   }
 ]
 ```
 
 `datetime`, `os_patch_level`, `os_sdk_level` and `ota_property_files` are copied from `META-INF/com/android/metadata` of the package (`post-timestamp`, `post-security-patch-level`, `post-sdk-level`, `ota-property-files`).
 The Updater reads only the first item of `files`.
+`version` is the PerleOS version, `<major>.<minor>` (`ro.perleos.build.version` of the build); the Updater shows it as "PerleOS <version>".
 
 **One malformed entry breaks the feed for every device.**
 `datetime`, `files`, `type`, `version`, `filename`, `sha256`, `size` and `url` are required, `files` must not be empty, and `ota_property_files` must be well formed. If any of these fails, the update check fails as a whole.
