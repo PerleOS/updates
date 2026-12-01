@@ -7,6 +7,7 @@ SPDX-License-Identifier: CC0-1.0
 
 Builds of the LineageOS 24 (Android 17) line, newest first.
 Packages: <https://gitlab.com/ThePackrats/perleos-builds/-/packages>.
+Install guide: <https://github.com/PerleOS/updates/wiki/Install-on-TB-J706F>.
 
 No build has been released yet.
 

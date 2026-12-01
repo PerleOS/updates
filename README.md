@@ -8,9 +8,9 @@ SPDX-License-Identifier: CC0-1.0
 The list of PerleOS builds offered by the Updater (*Settings → System → System updates*), one JSON file per device.
 Branch `lineage-24.0` serves PerleOS builds based on LineageOS 24.
 
-| Device | Codename | Feed | Release notes |
-|---|---|---|---|
-| Lenovo Tab P11 Pro (TB-J706F) | `j706f` | [`j706f.json`](j706f.json) | [`j706f_changelog.md`](j706f_changelog.md) |
+| Device | Codename | Feed | Release notes | Install |
+|---|---|---|---|---|
+| Lenovo Tab P11 Pro (TB-J706F) | `j706f` | [`j706f.json`](j706f.json) | [`j706f_changelog.md`](j706f_changelog.md) | [wiki](https://github.com/PerleOS/updates/wiki/Install-on-TB-J706F) |
 
 PerleOS builds read their feed from
 `https://raw.githubusercontent.com/PerleOS/updates/lineage-24.0/<codename>.json`,
