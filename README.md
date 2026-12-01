@@ -42,7 +42,7 @@ The format of the LineageOS Updater (`packages/apps/Updater`): a JSON list with 
       }
     ],
     "type": "unofficial",
-    "version": "0.1"
+    "version": "1.0"
   }
 ]
 ```
